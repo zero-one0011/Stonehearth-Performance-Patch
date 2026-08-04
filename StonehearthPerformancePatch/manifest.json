@@ -1,0 +1,16 @@
+{
+   "info": {
+      "name": "Stonehearth Performance Patch",
+      "namespace": "shpp",
+      "version": 3,
+      "description": "Melhora a performance do jogo otimizando busca de inventário e requisições de IA.",
+      "authors": [
+         "zero_one"
+      ]
+   },
+   "server": {
+      "scripts": [
+         "server.lua"
+      ]
+   }
+}
